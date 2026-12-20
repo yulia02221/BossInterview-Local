@@ -1,0 +1,19 @@
+.desk-modal{width:min(530px,94vw);padding:24px;border:1px solid #858d9933;max-height:90vh;border-radius:22px;box-shadow:0 24px 88px #11192832;background:#202329;color:#f4f6f8;font-size:14px;line-height:1.6;margin:auto}
+.theme-light .desk-modal{background:#fafbfc;color:#232832}
+.desk-modal::backdrop{background:#1017254a;backdrop-filter:blur(5px)}
+.desk-modal h2{font-size:19px;font-weight:bold}
+.desk-modal p{font-size:13px;opacity:.85;margin:10px 0;overflow-wrap:anywhere}
+.desk-modal label{display:block;font-weight:600;margin:12px 0;font-size:13px}
+.desk-modal input:not([type=checkbox]),.desk-modal textarea{display:block;width:100%;background:#9298a110;border:1px solid #8893a24d;color:inherit;font-size:14px;padding:8px 11px;border-radius:10px;margin-top:5px;font-weight:400}
+.desk-modal [hidden]{display:none!important}
+.desk-line,.desk-check{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+.desk-row{display:grid;grid-template-columns:1fr 1fr;column-gap:10px}
+.desk-row label{margin-bottom:0}
+.desk-modal button{border:0;border-radius:12px;background:#868c9b20;color:inherit;padding:9px 14px;font-weight:600;font-size:13px}
+.desk-modal button:hover{filter:brightness(.85)}
+.desk-modal button.strong{color:#181c21;background:#fff}
+.theme-light .desk-modal button.strong{background:#252932;color:white}
+.desk-modal button:disabled{opacity:.46}
+.desk-modal .desk-close{font-size:22px;padding:0;width:32px}
+.desk-modal .desk-feedback:empty{display:none}
+.desk-modal #events{white-space:pre-wrap;max-height:420px;overflow:auto;font-size:13px;margin-top:14px}

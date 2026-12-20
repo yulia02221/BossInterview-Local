@@ -1,0 +1,25 @@
+# Only publish reviewed source files and documentation
+/client/
+/prerequisites/
+/recovered/
+/report/
+/readable/
+/tools/python313/
+/tools/rea/
+/Standalone/runtime/
+/Standalone/checks/
+/Standalone/testing/
+/Standalone/compiled.cs
+**/__pycache__/
+*.pyc
+*.log
+*.exe
+*.zip
+*.db*
+*.sqlite*
+*.yaml
+.env*
+model.json
+node_modules/
+.vscode/
+.idea/
